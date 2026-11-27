@@ -16,4 +16,4 @@ FROM alpine/helm:${base}
 LABEL maintainer="Sascha Peilicke <sascha@peilicke.de"
 LABEL description="Helm and Skopeo"
 
-RUN apk add skopeo
+RUN apk add openssl skopeo
